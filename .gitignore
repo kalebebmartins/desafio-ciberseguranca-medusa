@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Saída temporária de ferramentas
+*.log
+*.tmp
