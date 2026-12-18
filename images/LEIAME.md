@@ -7,6 +7,7 @@ Salve cada captura de tela com o nome exato abaixo (o README já aponta para ele
 - `02-wordlist-senhas.png` — criação da wordlist de senhas
 - `06-dvwa-falso-positivo-comando.png` — comando `-M http` com os avisos "Invalid method"
 - `06-dvwa-falso-positivo.png` — todas as senhas marcadas como SUCCESS (falso positivo)
+- `03-ftp-acesso.png` — login validado no FTP (`230 Login successful` + `ls`)
 
 ## ⬜ Faltam adicionar
 - `01-nmap.png` — resultado do `nmap -n -sV -p 21,22,80,139,445 192.168.128.2`

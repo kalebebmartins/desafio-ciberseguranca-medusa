@@ -123,9 +123,10 @@ medusa -h 192.168.128.2 -U wordlists/usuarios.txt -P wordlists/senhas.txt -M ftp
 ```bash
 ftp 192.168.128.2
 # Usuário: msfadmin / Senha: msfadmin
+# -> 230 Login successful.
 ```
 
-📷 _Evidência:_ `images/03-ftp-medusa.png`
+📷 _Evidências:_ `images/03-ftp-medusa.png` (Medusa achando a senha) · `images/03-ftp-acesso.png` (login validado: `230 Login successful` + `ls`)
 
 ---
 
